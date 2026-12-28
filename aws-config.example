@@ -1,0 +1,17 @@
+[sso-session demo]
+sso_start_url = https://YOUR-START-URL/start
+sso_region = YOUR-IDENTITY-CENTER-REGION
+sso_registration_scopes = sso:account:access
+
+[profile signin]
+sso_session = demo
+sso_account_id = YOUR-ACCOUNT-ID
+sso_role_name = YOUR-PERMISSION-SET
+region = us-east-1
+
+[profile claude-dev]
+role_arn = arn:aws:iam::YOUR-ACCOUNT-ID:role/ClaudeCodeDeveloper
+source_profile = signin
+# One name per person. You see it in CloudTrail.
+role_session_name = YOUR-NAME
+region = us-east-1

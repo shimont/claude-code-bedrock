@@ -1,0 +1,21 @@
+{
+  "requiredMinimumVersion": "2.1.354",
+  "allowedProviders": ["bedrock"],
+  "awsAuthRefresh": "aws sso login --profile signin",
+  "env": {
+    "CLAUDE_CODE_USE_BEDROCK": "1",
+    "AWS_REGION": "us-east-1",
+    "AWS_PROFILE": "claude-dev",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "us.anthropic.claude-opus-5-6",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "us.anthropic.claude-sonnet-5-6"
+  },
+  "availableModels": [
+    "us.anthropic.claude-opus-5-6",
+    "us.anthropic.claude-sonnet-5-6"
+  ],
+  "enforceAvailableModels": true,
+  "permissions": {
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable"
+  }
+}
