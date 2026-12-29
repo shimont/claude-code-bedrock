@@ -2,6 +2,9 @@
 
 To run Claude Code on Amazon Bedrock with Opus 5.6, an admin turns on the `aws_review` data retention mode in each Region you use, creates one IAM role that can call the models, and puts one `managed-settings.json` file on every laptop. Developers sign in with the company login, and they don't need a Claude subscription.
 
+- Video, the whole setup step by step (8 minutes): https://youtu.be/Kupw-kHUE8E
+- Article, with the screenshots and the errors I got: https://www.linkedin.com/pulse/claude-code-billed-through-your-aws-account-full-amazon-shimon-tolts-hknsf/
+
 Tested on December 26 and 28, 2026, in us-east-1, with Claude Code 2.1.358.
 
 | File | What it is |
