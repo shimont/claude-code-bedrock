@@ -48,4 +48,4 @@ Run `terraform destroy`, or delete the role in the console. Then set the retenti
 aws bedrock put-account-data-retention --mode inherit --region us-east-1 --profile admin
 ```
 
-By Shimon Tolts, AWS Community Hero and Claude Ambassador.
+By Shimon Tolts, AWS Community Hero and Claude Ambassador. I test new AWS and Claude releases on a real account: [subscribe on YouTube](https://www.youtube.com/@ShimOnOps?sub_confirmation=1).
